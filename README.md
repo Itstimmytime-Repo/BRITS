@@ -6,7 +6,7 @@
 - PORTAL 3.0 : Menambahkan sub tab untuk pendataan tamu, dan juga penambahan pembagian kelas.
 
 ! UPDATE 24 NOVEMBER 2026
-INDEX 4.0
+PORTAL 2.0
 - FIX UI DAN MENAMBAHKAN BEBERAPA UX UNTUK PORTALNYA
 - FIX BUG
 - FIX ANIMASI DATA SISWA
